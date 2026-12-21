@@ -1,0 +1,10 @@
+plugins { id 'com.android.application'; id 'org.jetbrains.kotlin.android' }
+android {
+    namespace 'com.azerostudio.layr'
+    compileSdk 34
+    defaultConfig { applicationId 'com.azerostudio.layr'; minSdk 26; targetSdk 27 // sengaja: refleksi setLaunchWindowingMode (hidden API) diblokir kalau targetSdk>=28; versionCode 12; versionName '1.0.9' }
+    buildTypes { release { minifyEnabled true; shrinkResources true; proguardFiles getDefaultProguardFile('proguard-android-optimize.txt') } }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+    kotlinOptions { jvmTarget = '17' }
+}
+dependencies { } // nol dependency runtime — Views bawaan Android

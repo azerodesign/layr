@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <!-- layer belakang: window kedua, offset = multi floating -->
+    <path android:fillColor="#3B2A6B" android:pathData="M44,20h34a9,9 0,0 1,9 9v42a9,9 0,0 1,-9 9h-34a9,9 0,0 1,-9 -9v-42a9,9 0,0 1,9 -9z"/>
+    <path android:fillColor="#A78BFA" android:fillAlpha="0.55" android:pathData="M44,20h34a9,9 0,0 1,9 9v3h-52v-3a9,9 0,0 1,9 -9z"/>
+    <!-- window utama melayang -->
+    <path android:fillColor="#7C3AED" android:pathData="M28,30h44a11,11 0,0 1,11 11v36a11,11 0,0 1,-11 11h-44a11,11 0,0 1,-11 -11v-36a11,11 0,0 1,11 -11z"/>
+    <path android:fillColor="#8B5CF6" android:pathData="M28,30h44a11,11 0,0 1,11 11v4h-66v-4a11,11 0,0 1,11 -11z"/>
+    <!-- titik title bar -->
+    <path android:fillColor="#FFFFFF" android:pathData="M27,37.5m-2.6,0a2.6,2.6 0,1 1,5.2 0a2.6,2.6 0,1 1,-5.2 0"/>
+    <path android:fillColor="#FFFFFF" android:fillAlpha="0.65" android:pathData="M35.5,37.5m-2.6,0a2.6,2.6 0,1 1,5.2 0a2.6,2.6 0,1 1,-5.2 0"/>
+    <path android:fillColor="#FFFFFF" android:fillAlpha="0.4" android:pathData="M44,37.5m-2.6,0a2.6,2.6 0,1 1,5.2 0a2.6,2.6 0,1 1,-5.2 0"/>
+    <!-- isi window: baris aplikasi -->
+    <path android:fillColor="#FFFFFF" android:fillAlpha="0.92" android:pathData="M27,52h30a3.5,3.5 0,0 1,0 7h-30a3.5,3.5 0,0 1,0 -7z"/>
+    <path android:fillColor="#FFFFFF" android:fillAlpha="0.45" android:pathData="M27,65h20a3.5,3.5 0,0 1,0 7h-20a3.5,3.5 0,0 1,0 -7z"/>
+    <!-- dock pill taskbar di bawah, tumpang tindih window -->
+    <path android:fillColor="#120C26" android:strokeColor="#A78BFA" android:strokeWidth="2" android:pathData="M34,80h40a9,9 0,0 1,0 18h-40a9,9 0,0 1,0 -18z"/>
+    <path android:fillColor="#A78BFA" android:pathData="M44,89m-3.4,0a3.4,3.4 0,1 1,6.8 0a3.4,3.4 0,1 1,-6.8 0"/>
+    <path android:fillColor="#FFFFFF" android:pathData="M54,89m-3.4,0a3.4,3.4 0,1 1,6.8 0a3.4,3.4 0,1 1,-6.8 0"/>
+    <path android:fillColor="#FFFFFF" android:fillAlpha="0.45" android:pathData="M64,89m-3.4,0a3.4,3.4 0,1 1,6.8 0a3.4,3.4 0,1 1,-6.8 0"/>
+</vector>

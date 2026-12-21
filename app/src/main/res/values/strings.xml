@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a11y_label">Layr — border floating otomatis</string>
+    <string name="a11y_desc">Layr hanya membaca posisi dan ukuran window aplikasi yang sedang melayang, supaya border dan toolbox bisa nempel persis dan mengikuti saat window digeser. Layr TIDAK membaca isi layar, teks, atau ketikan kamu.</string>
+</resources>

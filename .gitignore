@@ -1,0 +1,15 @@
+# Build output & artefak lokal
+build/
+app/build/
+build-manual/
+.gradle/
+*.apk
+*.aab
+*.idsig
+*.keystore
+*.jks
+build.log
+
+# Konfigurasi mesin lokal
+local.properties
+.tmp/
